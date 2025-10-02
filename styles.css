@@ -348,13 +348,15 @@ button:hover {
     height: 220px; 
     object-fit: cover;
     border-radius: 8px;
-    box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+    /* UPDATED: Precise drop shadow on bottom and right */
+    box-shadow: 2px 3px 9px ;
     transition: transform 0.3s ease, box-shadow 0.3s ease;
 }
 
 .career-card img:hover {
     transform: translateY(-5px);
-    box-shadow: 0 8px 20px rgba(0,0,0,0.15);
+    /* UPDATED: Deeper shadow on hover */
+    box-shadow: 2px 3px 9px ;
 }
 
 .career-card p {
@@ -1072,3 +1074,129 @@ footer {
         font-size: 0.8rem;
     }
 }
+
+
+/* --- Add this new CSS to your existing styles --- */
+
+
+/* Modal Header for close button alignment */
+.modal-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    margin-bottom: 20px;
+}
+
+.modal-header h2 {
+    margin-bottom: 0;
+    color: #3b5998;
+    font-size: 1.4rem;
+    flex-grow: 1;
+    text-align: left;
+}
+
+.modal-close-button {
+    background: none;
+    border: none;
+    font-size: 1.8rem;
+    color: #555;
+    cursor: pointer;
+    padding: 0;
+    line-height: 1;
+    margin-left: 15px;
+}
+
+.modal-close-button:hover {
+    color: #333;
+    background: none;
+}
+
+.requirements-list {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+.requirements-list li {
+    margin-bottom: 25px;
+    text-align: left;
+}
+
+.requirements-list li p {
+    font-size: 0.95rem;
+    color: #333;
+    margin-bottom: 15px;
+}
+
+.requirements-list li p strong {
+    color: #000;
+}
+
+.note-box {
+    background-color: #fff9c4;
+    border: 1px solid #ffeb3b;
+    padding: 15px;
+    border-radius: 5px;
+    font-size: 0.85rem;
+    color: #333;
+    margin-top: 15px;
+}
+
+.note-box h4 {
+    color: #ff9800;
+    margin-top: 0;
+    margin-bottom: 10px;
+    font-size: 1rem;
+}
+
+.social-media-note {
+    background-color: #e3f2fd;
+    border: 1px solid #90caf9;
+    padding: 15px;
+    border-radius: 5px;
+    text-align: center;
+    margin-top: 20px;
+}
+
+.social-media-note h3 {
+    color: #2196f3;
+    margin-top: 0;
+    margin-bottom: 10px;
+    font-size: 1.1rem;
+}
+
+.social-media-note p {
+    font-size: 0.9rem;
+    color: #333;
+}
+
+.modal-actions {
+    display: flex;
+    justify-content: flex-end;
+    margin-top: 25px;
+}
+
+/* Renamed to avoid conflict with top close button */
+.modal-close-button-bottom {
+  padding: 10px 20px;
+  border-radius: 5px;
+  border: 1px solid #ddd;
+  font-size: 1rem;
+  font-weight: 600;
+  cursor: pointer;
+  background-color: #f1f1f1;
+  color: #555;
+}
+
+.modal-close-button-bottom:hover {
+  background-color: #e6e6e6;
+}
+
+
+/* --- MODAL DEBUGGING STYLES --- */
+/* [popover]:popover-open {
+    display: block !important;
+    opacity: 1 !important;
+    transform: none !important;
+    z-index: 9999 !important;
+    border: 5px solid red !important; /* Makes it impossible to miss */

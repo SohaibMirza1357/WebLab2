@@ -8,7 +8,7 @@
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
 </head>
 <body>
-    <nav>
+    <nav id="home">
         <header class="logo-section">
             <img src="./images/navylogo.gif" class="logo-icon">
             <h1 class="logo-text">Four Dimensional Force</h1>
@@ -17,24 +17,21 @@
         <div class="nav-container">
             <ul>
                 <li><a href="#">Home</a></li>
-                <li><a href="#">About Us</a></li>
+                <li><a href="#careers-section">About Us</a></li>
                 <li><a href="#">Registration <br>Slip</a></li>
                 <li><a href="#">Result</a></li>
                 <li><a href="#">PNR&SCs</a></li>
-                <li><a href="#">Gallery</a></li>
+                <li><a href="#gallery">Gallery</a></li>
                 <li><a href="#" class="dropdown">Interview <br>Prep</a></li>
-                <li><a href="#" class="dropdown">FAQs</a></li>
+                <li><a href="#faq-section" class="dropdown">FAQs</a></li>
                 <li><a href="#" class="dropdown">How <br>to..Booklet</a></li>
             </ul>
              <button class="practice-test-btn">Practice Test</button>
         </div>
 
-    
-        
-        
     </nav>
     
-    <section class="announcement">
+    <section  class="announcement">
         <marquee behavior="scroll" direction="left" scrollamount="3">
             <strong>Announcement:</strong>Final result of Sailor Batch A-2025 has been uploaded. | Entrance Test Result of SSC 2025-B is uploaded online.  |  Important Announcement: Candidates shortlisted for Sailor Batch A-2025 will not be considered as REPEATER for Sailor Batch B-2025. They are to appear in Entrance Test of Sailor Batch B-2025. | Entrance Test Result of Sailor Batch B-2025 has been uploaded.
         </marquee>
@@ -46,7 +43,7 @@
             </video>
     </section>  
 
-    <section class="careers-section">
+    <section id="careers-section" class="careers-section">
         <h2>Careers in Pakistan Navy</h2>
         <p class="sub-heading">Latest Advertisement <span class="highlight">Civilian Batch A-2026</span></p>
         <div class="careers-grid">
@@ -107,7 +104,7 @@
         </div>
     </section>
 
-    <section class="faq-section">
+    <section id="faq-section" class="faq-section">
         <h2>Frequently Asked Questions</h2>
         <div class="faq-grid">
             <div class="faq-card">
@@ -154,7 +151,7 @@
     <img src="images/pakistan-map.jpg" alt="Pakistan Navy" class="half-screen-image">
     </section>
 
-    <section class="carousel-section">
+    <section id="PNR&SC" class="carousel-section">
     <h2 class="carousel-title">PN Recruitment & Selection Centers</h2>
     
     <div class="carousel-container">
@@ -204,35 +201,70 @@
 
             <div class="footer-column links-column">
                 <ul>
-                    <li><a href="#">Home</a></li>
-                    <li><a href="#">About Us</a></li>
-                    <li><a href="#">PN Recruitment & Selection Centers</a></li>
-                    <li><a href="#">Join Pak Army</a></li>
-                    <li><a href="#">Join PAF</a></li>
-                    <li><a href="#">ISSB</a></li>
+                    <li><a href="#home">Home</a></li>
+                    <li><a href="#careers-section">About Us</a></li>
+                    <li><a href="#PNR&SC">PN Recruitment & Selection Centers</a></li>
+                    <li><a href="https://joinpakarmy.gov.pk/">Join Pak Army</a></li>
+                    <li><a href="https://paf.gov.pk/">Join PAF</a></li>
+                    <li><a href="https://issb.gov.pk/">ISSB</a></li>
                 </ul>
                 <div class="social-icons">
-                    <a href="#" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
-                    <a href="#" aria-label="Twitter"><i class="fab fa-twitter"></i></a>
+                    <a href="https://www.facebook.com/" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+                    <a href="https://x.com/i/flow/login?lang=en" aria-label="Twitter"><i class="fab fa-twitter"></i></a>
                 </div>
             </div>
 
-            <div class="footer-column gallery-column">
+            <div id="gallery" class="footer-column gallery-column">
                 <h3>Gallery</h3>
                 <div class="gallery-grid">
-                    <img src="./images/gallery1.jpg" alt="Gallery Image 1">
-                    <img src="./images/gallery2.jpg" alt="Gallery Image 2">
-                    <img src="./images/gallery3.jpg" alt="Gallery Image 3">
-                    <img src="./images/gallery4.jpg" alt="Gallery Image 4">
-                    <img src="./images/gallery5.jpg" alt="Gallery Image 5">
-                    <img src="./images/gallery6.jpg" alt="Gallery Image 6">
+                    <img src="https://joinpaknavy.gov.pk/storage/Gallery/20240112140324_PNS%20ZULFIQUAR%20(6).webp" alt="Gallery Image 1">
+                    <img src="https://joinpaknavy.gov.pk/storage/Gallery/20240112140324_IMG_6187.webp" alt="Gallery Image 2">
+                    <img src="https://joinpaknavy.gov.pk/storage/Gallery/20240112140144_DSC_5073%20copy%201.webp" alt="Gallery Image 3">
+                    <img src="https://joinpaknavy.gov.pk/storage/Gallery/20240112140624_IMG_7172.webp" alt="Gallery Image 4">
+                    <img src="https://joinpaknavy.gov.pk/storage/Gallery/20240312092307_2.1%20cadet%20POP%20with%20Heli.webp" alt="Gallery Image 5">
+                    <img src="https://joinpaknavy.gov.pk/storage/Gallery/20240112140624_9%20(22).webp" alt="Gallery Image 6">
                 </div>
             </div>
         </div>
         <div class="footer-bottom">
-            <p>All Rights Reserved 2025 <a href="#">Pakistan Navy</a></p>
+            <p>All Rights Reserved 2025 <a href="https://joinpaknavy.gov.pk/">Pakistan Navy</a></p>
         </div>
     </footer>
+
+    <div id="announcementModal" popover>
+  <div class="modal-content">
+    <div class="modal-header">
+      <h2>Following are mandatory requirements for recruitment process in Pakistan Navy:</h2>
+      <button popovertarget="announcementModal" class="modal-close-button">&times;</button>
+    </div>
+
+    <ul class="requirements-list">
+      <li>
+        <p><strong>CNIC</strong> for above 18 years old and <strong>Juvenile Card</strong> for under 18 years old issued by NADRA. No candidate will be entertained without NADRA Identity Card. (Photocopy/ colored copy is not acceptable).</p>
+      </li>
+      <li>
+        <p>Clear & colored picture uploading on registration form, uploading of blur or black-and-white picture would lead to ineligibility.</p>
+      </li>
+      <li>
+        <p>Colored printout of Registration Slip for entrance Test and same original Registration Slip (Stamped after entrance Test) for further recruitment formalities. Candidates with lost <strong>Original (Stamped)</strong> Registration Slip would be considered ineligible for recruitment formalities.</p>
+        
+        <div class="note-box">
+            <h4>NOTE</h4>
+            <p>پاکستان نیوی میں بھرتی / سلیکشن خاصا غیر شفاف کی جاتی ہے۔ اگر کسی امیدوار واالے کو کسی شخص کی طرف سے سکیم (Scam (clll) کے ذریعے رشوت کے لیے اکسایا گیا ھو اور بینک بیل کیا ھو۔ توادوار جواب نہ دیں، اور پاکستان نیوی کی ویب سائٹ پر دیے گے پاکستان نیوی کے بھرتی مرکز آلے ای میل اور رابطھ نمبر سے فورى طوپر سے رجوع کریں ۔ یاد رہے پاکستان نیوی کا املہ صرف پاکستان نیوی کی ویب سائٹ پر دیے گیے نمبروں کے ذریعے رابطہ کر تا ہے۔ مزید براں اطلاع دى جاتى ہے کہ بھرتی کے عمل میں چمادسازی / دھوکہ دھی کر نے والے امیدواران کے خلاف سخت قانونی کاروائی کی جائے گی.</p>
+        </div>
+
+        <div class="social-media-note">
+          <h3>سوشل میڈیا پر جھوٹی خبریں (فیک نیوز اور افواہیں) مت پھیلائو۔</h3>
+          <p>رجسٹریشن سے لے کر فائنل سلیکشن تک مروجہ وقت کے متعلق کسی بھی قسم کی معلومات (جیسا کہ رجسڑیشن سلیپ کی کاپی، پاس، فیل، سیلییکٹڈ وغیرہ کا سٹیٹس) سوشل میڈیا پر شیئر کرنا سختی سے منع ہے۔ خبرانے کی صورت میں مارشل یا سول کورٹ میں کاروائی کی جائے گی۔</p>
+        </div>
+      </li>
+    </ul>
+
+    <div class="modal-actions">
+      <button popovertarget="announcementModal" class="modal-close-button-bottom">Close</button>
+    </div>
+  </div>
+</div>
 
 </body>
 </html>
